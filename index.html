@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sparkk's Automation Portfolio</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #f4f7f6; color: #333; }
+        header { background-color: #1a202c; color: white; padding: 40px 20px; text-align: center; }
+        h1 { margin: 0; font-size: 2.5em; }
+        .container { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+        .project { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        .project h2 { margin-top: 0; color: #2b6cb0; }
+        .project p { line-height: 1.6; }
+        .btn { display: inline-block; background-color: #3182ce; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 10px; }
+        .btn:hover { background-color: #2b6cb0; }
+        .contact { text-align: center; margin-top: 40px; padding: 20px; background: #e2e8f0; border-radius: 8px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sparkk</h1>
+        <p>AI & Workflow Automation Specialist</p>
+    </header>
+
+    <div class="container">
+        <h2 style="text-align: center; color: #4a5568;">My Automation Projects</h2>
+
+        <!-- Project 1 -->
+        <div class="project">
+            <h2>AI Customer Support Automation</h2>
+            <p><strong>Tech Stack:</strong> n8n, OpenAI (GPT-4o-mini), JavaScript, Gmail API</p>
+            <p><strong>Overview:</strong> Built an intelligent routing system that captures customer tickets via a web form. The AI drafts automated replies for normal inquiries, while a JavaScript node sanitizes data. An IF-node acts as a human-in-the-loop escalation, routing refund requests directly to a human agent's inbox.</p>
+            <a href="#" class="btn">View Workflow Video (Add link later)</a>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project">
+            <h2>AI Content Automation System</h2>
+            <p><strong>Tech Stack:</strong> n8n, OpenAI, JavaScript, Google Sheets</p>
+            <p><strong>Overview:</strong> Developed a content pipeline where a single topic input generates a full 7-day social media calendar (video ideas, hooks, captions, hashtags). It uses a strict prompt to output JSON, a JavaScript node to parse the data into 7 individual items, and saves them to Google Sheets automatically.</p>
+            <a href="#" class="btn">View Workflow Video (Add link later)</a>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="contact">
+            <h2>Let's work together!</h2>
+            <p>Interested in automating your business? Feel free to reach out.</p>
+            <a href="mailto:vkr3365@gmail.com" class="btn">Contact Me via Email</a>
+        </div>
+    </div>
+
+</body>
+</html>
